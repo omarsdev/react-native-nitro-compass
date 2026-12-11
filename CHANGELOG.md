@@ -1,3 +1,9 @@
+## [1.2.7](https://github.com/omarsdev/react-native-nitro-compass/compare/v1.2.6...v1.2.7) (2026-12-11)
+
+### 📚 Documentation
+
+* rewrite the README and npm metadata so the library is easier to find and choose ([740e37c](https://github.com/omarsdev/react-native-nitro-compass/commit/740e37c7d9104b5fcf0b901c5af57b94b53c28a7))
+
 ## [1.2.6](https://github.com/omarsdev/react-native-nitro-compass/compare/v1.2.5...v1.2.6) (2026-12-11)
 
 ### 🐛 Bug Fixes
