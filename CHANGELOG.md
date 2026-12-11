@@ -1,3 +1,9 @@
+## [1.2.6](https://github.com/omarsdev/react-native-nitro-compass/compare/v1.2.5...v1.2.6) (2026-12-11)
+
+### 🐛 Bug Fixes
+
+* **android:** regenerate bindings with nitrogen 0.37 so the library compiles on Kotlin 2.3 ([f927685](https://github.com/omarsdev/react-native-nitro-compass/commit/f9276855d7bb8cf237000615484b5e1c7f04cde2))
+
 ## [1.2.5](https://github.com/omarsdev/react-native-nitro-compass/compare/v1.2.4...v1.2.5) (2026-05-10)
 
 ### 🐛 Bug Fixes
